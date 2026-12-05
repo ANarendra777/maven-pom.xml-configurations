@@ -1,0 +1,7 @@
+<!--Add This Distribution Management Configuration in Your pom.xml Below the </dependencyManagement> Tag-->
+<distributionManagement>
+    <repository>
+        <id>local-repo</id>
+        <url>file:///path/to/local/directory</url>
+    </repository>
+</distributionManagement>
