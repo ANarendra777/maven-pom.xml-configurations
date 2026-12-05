@@ -1,0 +1,13 @@
+<!--Add This Plugin in Plugins Section to Run JAR File-->
+<plugin>
+    <artifactId>maven-jar-plugin</artifactId>
+    <version>3.4.2</version>
+    <configuration>
+        <archive>
+            <manifest>
+              <addDefaultImplementationEntries>true</addDefaultImplementationEntries>
+              <mainClass>com.google.App</mainClass>     <!-- Replace with your main class -->
+            </manifest>
+        </archive>
+    </configuration>
+</plugin>
